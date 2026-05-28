@@ -1,0 +1,34 @@
+@{ ViewData["Title"] = "Nueva Compra"; var productos = ViewBag.Productos as IEnumerable<Producto>; }
+<div class="row justify-content-center"><div class="col-md-10"><div class="card stat-card p-4">
+    <h5 class="fw-bold mb-3"><i class="bi bi-cart-plus me-2"></i>Registrar Compra</h5>
+    <form asp-action="Crear" method="post" id="formCompra">@Html.AntiForgeryToken()
+        <div class="row mb-3">
+            <div class="col-md-6"><label class="form-label fw-semibold">Proveedor</label><select name="proveedorId" class="form-select" asp-items="@ViewBag.Proveedores" required></select></div>
+            <div class="col-md-6"><label class="form-label fw-semibold">Observaciones</label><input name="observaciones" class="form-control" /></div>
+        </div>
+        <h6 class="fw-bold">Productos</h6>
+        <div id="detalles"></div>
+        <button type="button" class="btn btn-outline-primary btn-sm mb-3" onclick="agregarFila()"><i class="bi bi-plus me-1"></i>Agregar Producto</button>
+        <hr />
+        <div class="d-flex gap-2"><button type="submit" class="btn btn-accent"><i class="bi bi-check-lg me-1"></i>Registrar Compra</button><a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a></div>
+    </form>
+</div></div></div>
+@section Scripts {
+<script>
+    const productos = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(productos?.Select(p => new { p.Id, p.Nombre, p.PrecioCompra })));
+    let fila = 0;
+    function agregarFila() {
+        const opts = productos.map(p => `<option value="${p.Id}" data-precio="${p.PrecioCompra}">${p.Nombre}</option>`).join('');
+        const html = `<div class="row g-2 mb-2 align-items-end" id="fila${fila}">
+            <div class="col-md-5"><select name="productoIds" class="form-select form-select-sm" onchange="setPrecio(this,${fila})">${opts}</select></div>
+            <div class="col-md-2"><input name="cantidades" type="number" min="1" value="1" class="form-control form-control-sm" required /></div>
+            <div class="col-md-3"><input name="precios" id="precio${fila}" type="number" step="0.01" value="${productos[0]?.PrecioCompra||0}" class="form-control form-control-sm" required /></div>
+            <div class="col-md-2"><button type="button" class="btn btn-sm btn-outline-danger" onclick="document.getElementById('fila${fila}').remove()"><i class="bi bi-trash"></i></button></div>
+        </div>`;
+        document.getElementById('detalles').insertAdjacentHTML('beforeend', html);
+        fila++;
+    }
+    function setPrecio(sel, f) { document.getElementById('precio'+f).value = sel.options[sel.selectedIndex].dataset.precio; }
+    agregarFila();
+</script>
+}

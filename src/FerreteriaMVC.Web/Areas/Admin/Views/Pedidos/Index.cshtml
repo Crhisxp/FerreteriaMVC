@@ -1,0 +1,32 @@
+@model IEnumerable<Pedido>
+@{ ViewData["Title"] = "Pedidos"; }
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h4 class="fw-bold mb-0"><i class="bi bi-bag-check me-2"></i>Pedidos</h4>
+    <div class="btn-group btn-group-sm">
+        <a asp-action="Index" class="btn @(ViewBag.EstadoFiltro == null ? "btn-accent" : "btn-outline-secondary")">Todos</a>
+        <a asp-action="Index" asp-route-estado="Pendiente" class="btn @(ViewBag.EstadoFiltro == "Pendiente" ? "btn-warning" : "btn-outline-warning")">Pendientes</a>
+        <a asp-action="Index" asp-route-estado="Confirmado" class="btn @(ViewBag.EstadoFiltro == "Confirmado" ? "btn-info" : "btn-outline-info")">Confirmados</a>
+        <a asp-action="Index" asp-route-estado="Entregado" class="btn @(ViewBag.EstadoFiltro == "Entregado" ? "btn-success" : "btn-outline-success")">Entregados</a>
+    </div>
+</div>
+<div class="card stat-card"><div class="table-responsive">
+    <table class="table table-custom mb-0">
+        <thead><tr><th>#</th><th>Fecha</th><th>Cliente</th><th>Total</th><th>Estado</th><th class="text-end">Acciones</th></tr></thead>
+        <tbody>
+        @foreach (var p in Model) {
+            var badgeClass = p.Estado switch { "Pendiente" => "bg-warning text-dark", "Confirmado" => "bg-info", "Preparado" => "bg-primary", "Entregado" => "bg-success", "Cancelado" => "bg-danger", _ => "bg-secondary" };
+            <tr><td>@p.Id</td><td>@p.Fecha.ToString("dd/MM/yyyy HH:mm")</td><td>@p.Cliente?.NombreCompleto</td><td class="fw-bold">$@p.Total.ToString("N2")</td>
+            <td><span class="badge @badgeClass">@p.Estado</span></td>
+            <td class="text-end">
+                <a asp-action="Detalle" asp-route-id="@p.Id" class="btn btn-sm btn-outline-info"><i class="bi bi-eye"></i></a>
+                @if (p.Estado == "Pendiente") {
+                    <form asp-action="CambiarEstado" method="post" class="d-inline">@Html.AntiForgeryToken()<input type="hidden" name="id" value="@p.Id" /><input type="hidden" name="nuevoEstado" value="Confirmado" /><button class="btn btn-sm btn-outline-success" title="Confirmar"><i class="bi bi-check-lg"></i></button></form>
+                    <form asp-action="CambiarEstado" method="post" class="d-inline">@Html.AntiForgeryToken()<input type="hidden" name="id" value="@p.Id" /><input type="hidden" name="nuevoEstado" value="Cancelado" /><button class="btn btn-sm btn-outline-danger" title="Cancelar"><i class="bi bi-x-lg"></i></button></form>
+                }
+                @if (p.Estado == "Confirmado") { <form asp-action="CambiarEstado" method="post" class="d-inline">@Html.AntiForgeryToken()<input type="hidden" name="id" value="@p.Id" /><input type="hidden" name="nuevoEstado" value="Preparado" /><button class="btn btn-sm btn-outline-primary" title="Preparar"><i class="bi bi-box"></i></button></form> }
+                @if (p.Estado == "Preparado") { <form asp-action="CambiarEstado" method="post" class="d-inline">@Html.AntiForgeryToken()<input type="hidden" name="id" value="@p.Id" /><input type="hidden" name="nuevoEstado" value="Entregado" /><button class="btn btn-sm btn-outline-success" title="Entregar"><i class="bi bi-truck"></i></button></form> }
+            </td></tr>
+        }
+        </tbody>
+    </table>
+</div></div>

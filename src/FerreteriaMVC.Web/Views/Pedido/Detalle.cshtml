@@ -1,0 +1,18 @@
+@model Pedido
+@{ ViewData["Title"] = $"Pedido #{Model.Id}"; var badgeClass = Model.Estado switch { "Pendiente" => "bg-warning text-dark", "Confirmado" => "bg-info", "Preparado" => "bg-primary", "Entregado" => "bg-success", "Cancelado" => "bg-danger", _ => "bg-secondary" }; }
+<div class="container py-4">
+    <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a asp-action="MisPedidos">Mis Pedidos</a></li><li class="breadcrumb-item active">Pedido #@Model.Id</li></ol></nav>
+    <div class="card border-0 shadow-sm fade-in" style="border-radius:16px;">
+        <div class="card-body p-4">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="fw-bold mb-0">Pedido #@Model.Id</h4>
+                <span class="badge @badgeClass fs-6">@Model.Estado</span>
+            </div>
+            <p class="text-muted"><i class="bi bi-calendar me-1"></i>@Model.Fecha.ToString("dd/MM/yyyy HH:mm")</p>
+            @if (Model.FechaEntrega.HasValue) { <p class="text-success"><i class="bi bi-check-circle me-1"></i>Entregado: @Model.FechaEntrega.Value.ToString("dd/MM/yyyy HH:mm")</p> }
+            <table class="table mt-3"><thead class="table-dark"><tr><th>Producto</th><th>Cant.</th><th>Precio</th><th>Subtotal</th></tr></thead>
+            <tbody>@foreach (var d in Model.Detalles) { <tr><td>@d.Producto?.Nombre</td><td>@d.Cantidad</td><td>$@d.PrecioUnitario.ToString("N2")</td><td class="fw-bold">$@d.Subtotal.ToString("N2")</td></tr> }</tbody></table>
+            <div class="text-end"><h4 class="fw-bold text-success">Total: $@Model.Total.ToString("N2")</h4></div>
+        </div>
+    </div>
+</div>

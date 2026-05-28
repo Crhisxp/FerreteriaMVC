@@ -1,0 +1,19 @@
+@{ ViewData["Title"] = "Reportes"; var masVendidos = ViewBag.MasVendidos as IEnumerable<(string Producto, int Cantidad)>; }
+<h4 class="fw-bold mb-4"><i class="bi bi-graph-up me-2"></i>Reportes</h4>
+<div class="card stat-card p-3 mb-4">
+    <form method="get" class="row g-2 align-items-end">
+        <div class="col-md-4"><label class="form-label small">Desde</label><input type="date" name="desde" value="@(((DateTime)ViewBag.Desde).ToString("yyyy-MM-dd"))" class="form-control form-control-sm" /></div>
+        <div class="col-md-4"><label class="form-label small">Hasta</label><input type="date" name="hasta" value="@(((DateTime)ViewBag.Hasta).ToString("yyyy-MM-dd"))" class="form-control form-control-sm" /></div>
+        <div class="col-md-4"><button class="btn btn-sm btn-accent w-100 mt-3"><i class="bi bi-search me-1"></i>Consultar</button></div>
+    </form>
+</div>
+<div class="row g-4 mb-4">
+    <div class="col-md-4"><div class="card stat-card p-3"><small class="text-muted">Ventas en Rango</small><h3 class="fw-bold text-success">$@(((decimal)ViewBag.VentasRango).ToString("N2"))</h3></div></div>
+    <div class="col-md-4"><div class="card stat-card p-3"><small class="text-muted">Valor Inventario</small><h3 class="fw-bold text-primary">$@(((decimal)ViewBag.ValorInventario).ToString("N2"))</h3></div></div>
+    <div class="col-md-4"><div class="card stat-card p-3"><small class="text-muted">Gasto Compras (Mes)</small><h3 class="fw-bold text-danger">$@(((decimal)ViewBag.GastoMensual).ToString("N2"))</h3></div></div>
+</div>
+<div class="card stat-card p-3">
+    <h6 class="fw-bold"><i class="bi bi-trophy me-2"></i>Productos Más Vendidos</h6>
+    <table class="table table-sm"><thead><tr><th>#</th><th>Producto</th><th>Unidades</th></tr></thead>
+    <tbody>@{ var i = 1; } @if (masVendidos != null) { @foreach (var item in masVendidos) { <tr><td>@(i++)</td><td>@item.Producto</td><td><span class="badge bg-warning text-dark">@item.Cantidad</span></td></tr> } }</tbody></table>
+</div>

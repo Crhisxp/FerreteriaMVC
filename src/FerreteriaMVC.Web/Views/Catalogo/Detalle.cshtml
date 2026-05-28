@@ -1,0 +1,29 @@
+@model Producto
+@{ ViewData["Title"] = Model.Nombre; }
+<div class="container py-4">
+    <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a asp-controller="Catalogo" asp-action="Index">Catálogo</a></li><li class="breadcrumb-item active">@Model.Nombre</li></ol></nav>
+    <div class="row fade-in">
+        <div class="col-md-5">
+            @if (!string.IsNullOrEmpty(Model.ImagenUrl)) { <img src="@Model.ImagenUrl" class="img-fluid rounded-4 shadow" alt="@Model.Nombre" /> }
+            else { <div class="bg-light rounded-4 d-flex align-items-center justify-content-center" style="height:350px;"><i class="bi bi-image text-muted display-1"></i></div> }
+        </div>
+        <div class="col-md-7">
+            <span class="category-badge mb-2 d-inline-block">@Model.Categoria?.Nombre</span>
+            <h2 class="fw-bold">@Model.Nombre</h2>
+            <p class="text-muted">@(Model.Descripcion ?? "Sin descripción disponible.")</p>
+            <p class="text-muted small">Código: <code>@Model.Codigo</code></p>
+            <h3 class="price my-3">$@Model.PrecioVenta.ToString("N2")</h3>
+            <p class="@(Model.Stock > 0 ? "text-success" : "text-danger") fw-semibold">
+                @(Model.Stock > 0 ? $"✅ {Model.Stock} disponibles" : "❌ Sin stock")
+            </p>
+            @if (Model.Stock > 0) {
+                <form asp-controller="Carrito" asp-action="Agregar" method="post" class="d-flex gap-2 align-items-center mt-3">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="productoId" value="@Model.Id" />
+                    <input type="number" name="cantidad" value="1" min="1" max="@Model.Stock" class="form-control" style="width:80px;" />
+                    <button class="btn btn-primary-custom"><i class="bi bi-cart-plus me-1"></i>Agregar al Carrito</button>
+                </form>
+            }
+        </div>
+    </div>
+</div>

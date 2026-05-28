@@ -1,0 +1,28 @@
+@{ ViewData["Title"] = "Nueva Venta"; var productos = ViewBag.Productos as IEnumerable<Producto>; }
+<div class="row justify-content-center"><div class="col-md-10"><div class="card stat-card p-4">
+    <h5 class="fw-bold mb-3"><i class="bi bi-cash-coin me-2"></i>Registrar Venta</h5>
+    <form asp-action="Crear" method="post">@Html.AntiForgeryToken()
+        <div class="row mb-3">
+            <div class="col-md-4"><label class="form-label fw-semibold">Comprobante</label><select name="tipoComprobante" class="form-select"><option>Boleta</option><option>Factura</option></select></div>
+        </div>
+        <h6 class="fw-bold">Productos</h6><div id="detalles"></div>
+        <button type="button" class="btn btn-outline-primary btn-sm mb-3" onclick="agregarFila()"><i class="bi bi-plus me-1"></i>Agregar</button>
+        <hr /><div class="d-flex gap-2"><button type="submit" class="btn btn-accent"><i class="bi bi-check-lg me-1"></i>Registrar</button><a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a></div>
+    </form>
+</div></div></div>
+@section Scripts {
+<script>
+    const prods = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(productos?.Select(p => new { p.Id, p.Nombre, p.PrecioVenta, p.Stock })));
+    let f = 0;
+    function agregarFila() {
+        const opts = prods.map(p => `<option value="${p.Id}" data-precio="${p.PrecioVenta}" data-stock="${p.Stock}">${p.Nombre} (Stock: ${p.Stock})</option>`).join('');
+        document.getElementById('detalles').insertAdjacentHTML('beforeend',
+            `<div class="row g-2 mb-2" id="fila${f}"><div class="col-md-5"><select name="productoIds" class="form-select form-select-sm" onchange="sp(this,${f})">${opts}</select></div>
+            <div class="col-md-2"><input name="cantidades" type="number" min="1" value="1" class="form-control form-control-sm" required /></div>
+            <div class="col-md-3"><input name="precios" id="p${f}" type="number" step="0.01" value="${prods[0]?.PrecioVenta||0}" class="form-control form-control-sm" required /></div>
+            <div class="col-md-2"><button type="button" class="btn btn-sm btn-outline-danger" onclick="document.getElementById('fila${f}').remove()"><i class="bi bi-trash"></i></button></div></div>`);
+        f++;
+    }
+    function sp(s,i){document.getElementById('p'+i).value=s.options[s.selectedIndex].dataset.precio;}
+    agregarFila();
+</script>}

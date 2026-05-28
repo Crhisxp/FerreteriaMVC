@@ -1,0 +1,42 @@
+/* ── Admin Layout Styles ── */
+:root {
+    --sidebar-width: 260px;
+    --sidebar-collapsed: 0px;
+    --bg-dark: #1a1d23;
+    --bg-card: #2d3139;
+    --accent: #f0a500;
+    --accent-hover: #d4940a;
+    --text-muted: #8b92a5;
+}
+
+body { font-family: 'Inter', 'Segoe UI', sans-serif; background: #f0f2f5; margin: 0; }
+
+.sidebar {
+    width: var(--sidebar-width); min-height: 100vh; background: var(--bg-dark) !important;
+    transition: width 0.3s ease, opacity 0.3s ease; overflow: hidden; flex-shrink: 0;
+}
+.sidebar.collapsed { width: var(--sidebar-collapsed); opacity: 0; pointer-events: none; }
+.sidebar .nav-link { border-radius: 8px; margin: 2px 0; padding: 10px 16px; transition: all 0.2s; font-size: 0.9rem; }
+.sidebar .nav-link:hover { background: rgba(240, 165, 0, 0.15); color: var(--accent) !important; transform: translateX(4px); }
+.sidebar .nav-link.active { background: var(--accent); color: #000 !important; font-weight: 600; }
+
+/* Cards */
+.stat-card { border: none; border-radius: 16px; background: white; box-shadow: 0 2px 12px rgba(0,0,0,0.06); transition: transform 0.2s, box-shadow 0.2s; }
+.stat-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.12); }
+.stat-card .icon { width: 52px; height: 52px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; }
+
+/* Tables */
+.table-custom { border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+.table-custom thead { background: var(--bg-dark); color: white; }
+.table-custom tbody tr { transition: background 0.15s; }
+.table-custom tbody tr:hover { background: #f8f9fa; }
+
+/* Badge stock bajo */
+.badge-stock-bajo { animation: pulse 2s infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+
+/* Buttons */
+.btn-accent { background: var(--accent); color: #000; border: none; font-weight: 600; }
+.btn-accent:hover { background: var(--accent-hover); color: #000; }
+
+@media (max-width: 768px) { .sidebar { position: fixed; z-index: 1000; } .sidebar.collapsed { width: 0; } }

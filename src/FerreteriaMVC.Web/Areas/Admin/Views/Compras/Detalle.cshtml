@@ -1,0 +1,14 @@
+@model Compra
+@{ ViewData["Title"] = "Detalle de Compra"; }
+<div class="row justify-content-center"><div class="col-md-8"><div class="card stat-card p-4">
+    <h5 class="fw-bold mb-3"><i class="bi bi-receipt me-2"></i>Compra #@Model.Id</h5>
+    <div class="row mb-3">
+        <div class="col-md-4"><strong>Proveedor:</strong> @Model.Proveedor?.Nombre</div>
+        <div class="col-md-4"><strong>Fecha:</strong> @Model.Fecha.ToString("dd/MM/yyyy HH:mm")</div>
+        <div class="col-md-4"><strong>Total:</strong> <span class="fw-bold text-success">$@Model.Total.ToString("N2")</span></div>
+    </div>
+    @if (!string.IsNullOrEmpty(Model.Observaciones)) { <p class="text-muted"><strong>Obs:</strong> @Model.Observaciones</p> }
+    <table class="table table-sm"><thead class="table-dark"><tr><th>Producto</th><th>Cantidad</th><th>P.Unit</th><th>Subtotal</th></tr></thead>
+    <tbody>@foreach (var d in Model.Detalles) { <tr><td>@d.Producto?.Nombre</td><td>@d.Cantidad</td><td>$@d.PrecioUnitario.ToString("N2")</td><td class="fw-bold">$@d.Subtotal.ToString("N2")</td></tr> }</tbody></table>
+    <a asp-action="Index" class="btn btn-outline-secondary"><i class="bi bi-arrow-left me-1"></i>Volver</a>
+</div></div></div>
