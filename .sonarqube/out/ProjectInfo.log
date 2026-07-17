@@ -1,0 +1,25 @@
+Product projects
+---------------------------------------
+/usr/src/src/FerreteriaMVC.Web/FerreteriaMVC.Web.csproj
+
+
+Test projects
+---------------------------------------
+/usr/src/tests/FerreteriaMVC.Tests/FerreteriaMVC.Tests.csproj
+
+
+Invalid projects
+---------------------------------------
+{none}
+
+
+Skipped projects
+---------------------------------------
+{none}
+
+
+Excluded projects
+---------------------------------------
+{none}
+
+

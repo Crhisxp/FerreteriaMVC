@@ -1,0 +1,17 @@
+﻿/usr/src/tests/FerreteriaMVC.Tests/GlobalUsings.cs
+/usr/src/tests/FerreteriaMVC.Tests/Helpers/TestDbHelper.cs
+/usr/src/tests/FerreteriaMVC.Tests/Unit/Models/ModelTests.cs
+/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/CarritoServiceTests.cs
+/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/CategoriaServiceTests.cs
+/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/CompraServiceTests.cs
+/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/PedidoEstadoTests.cs
+/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/PedidoServiceTests.cs
+/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/ProductoServiceTests.cs
+/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/ProveedorServiceTests.cs
+/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/ReporteServiceTests.cs
+/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/VentaServiceTests.cs
+/usr/src/tests/FerreteriaMVC.Tests/Unit/Validators/ImageValidatorTests.cs
+/root/.nuget/packages/microsoft.net.test.sdk/17.11.1/build/netcoreapp3.1/Microsoft.NET.Test.Sdk.Program.cs
+/root/.nuget/packages/xunit.runner.visualstudio/2.8.2/build/net6.0/xunit.runner.visualstudio.testadapter.dll
+/root/.nuget/packages/xunit.runner.visualstudio/2.8.2/build/net6.0/xunit.runner.reporters.netcoreapp10.dll
+/root/.nuget/packages/xunit.runner.visualstudio/2.8.2/build/net6.0/xunit.runner.utility.netcoreapp10.dll

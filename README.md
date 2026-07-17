@@ -186,11 +186,8 @@ La aplicación crea automáticamente un usuario administrador al iniciar por pri
 ## 🧪 Pruebas
 
 ```powershell
-# Ejecutar pruebas
-dotnet test
-
-# Ejecutar con cobertura
-dotnet test --collect:"XPlat Code Coverage"
+cd "C:\Users\User\Downloads\UNSCH\trabajo\FerreteriaMVC"
+.\run-tests.ps1
 ```
 
 ---

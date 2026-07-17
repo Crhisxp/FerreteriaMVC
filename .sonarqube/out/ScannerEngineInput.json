@@ -1,0 +1,140 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.2.1"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1784087016000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "FerreteriaMVC"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "/usr/src/.sonarqube/out/.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "/usr/src"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "/usr/src"
+    },
+    {
+      "key": "sonar.sources",
+      "value": "/usr/src/coverage/class.js,/usr/src/coverage/FerreteriaMVC.Web_AppDbContext.html,/usr/src/coverage/FerreteriaMVC.Web_ApplicationUser.html,/usr/src/coverage/FerreteriaMVC.Web_CarritoItemViewModel.html,/usr/src/coverage/FerreteriaMVC.Web_CarritoService.html,/usr/src/coverage/FerreteriaMVC.Web_CarritoViewModel.html,/usr/src/coverage/FerreteriaMVC.Web_Categoria.html,/usr/src/coverage/FerreteriaMVC.Web_CategoriaService.html,/usr/src/coverage/FerreteriaMVC.Web_Compra.html,/usr/src/coverage/FerreteriaMVC.Web_CompraService.html,/usr/src/coverage/FerreteriaMVC.Web_DashboardViewModel.html,/usr/src/coverage/FerreteriaMVC.Web_DetalleCompra.html,/usr/src/coverage/FerreteriaMVC.Web_DetallePedido.html,/usr/src/coverage/FerreteriaMVC.Web_DetalleVenta.html,/usr/src/coverage/FerreteriaMVC.Web_EstadoPedido.html,/usr/src/coverage/FerreteriaMVC.Web_ImageValidator.html,/usr/src/coverage/FerreteriaMVC.Web_Pedido.html,/usr/src/coverage/FerreteriaMVC.Web_PedidoService.html,/usr/src/coverage/FerreteriaMVC.Web_Producto.html,/usr/src/coverage/FerreteriaMVC.Web_ProductoService.html,/usr/src/coverage/FerreteriaMVC.Web_Proveedor.html,/usr/src/coverage/FerreteriaMVC.Web_ProveedorService.html,/usr/src/coverage/FerreteriaMVC.Web_ReporteService.html,/usr/src/coverage/FerreteriaMVC.Web_Roles.html,/usr/src/coverage/FerreteriaMVC.Web_Venta.html,/usr/src/coverage/FerreteriaMVC.Web_VentaService.html,/usr/src/coverage/index.html,/usr/src/coverage/main.js,/usr/src/coverage/report.css,/usr/src/.env,/usr/src/docker-compose-devsecops.yml,/usr/src/Dockerfile,/usr/src/run-tests.ps1,/usr/src/run-tests.sh,/usr/src/semgrep-report.json,/usr/src/trivy-report.json"
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890,B2C3D4E5-F6A7-8901-BCDE-F12345678901"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.projectKey",
+      "value": "FerreteriaMVC:A1B2C3D4-E5F6-7890-ABCD-EF1234567890"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.projectName",
+      "value": "FerreteriaMVC.Web"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.projectBaseDir",
+      "value": "/usr/src/src/FerreteriaMVC.Web"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.working.directory",
+      "value": "/usr/src/.sonarqube/out/.sonar/mod0"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.sources",
+      "value": "/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Controllers/CategoriasController.cs,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Controllers/ComprasController.cs,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Controllers/DashboardController.cs,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Controllers/PedidosController.cs,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Controllers/ProductosController.cs,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Controllers/ProveedoresController.cs,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Controllers/ReportesController.cs,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Controllers/UsuariosController.cs,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Controllers/VentasController.cs,/usr/src/src/FerreteriaMVC.Web/Controllers/AccountController.cs,/usr/src/src/FerreteriaMVC.Web/Controllers/CarritoController.cs,/usr/src/src/FerreteriaMVC.Web/Controllers/CatalogoController.cs,/usr/src/src/FerreteriaMVC.Web/Controllers/HomeController.cs,/usr/src/src/FerreteriaMVC.Web/Controllers/PedidoController.cs,/usr/src/src/FerreteriaMVC.Web/Data/AppDbContext.cs,/usr/src/src/FerreteriaMVC.Web/Data/DbSeeder.cs,/usr/src/src/FerreteriaMVC.Web/Models/ApplicationUser.cs,/usr/src/src/FerreteriaMVC.Web/Models/Categoria.cs,/usr/src/src/FerreteriaMVC.Web/Models/Compra.cs,/usr/src/src/FerreteriaMVC.Web/Models/DetalleCompra.cs,/usr/src/src/FerreteriaMVC.Web/Models/DetallePedido.cs,/usr/src/src/FerreteriaMVC.Web/Models/DetalleVenta.cs,/usr/src/src/FerreteriaMVC.Web/Models/Pedido.cs,/usr/src/src/FerreteriaMVC.Web/Models/Producto.cs,/usr/src/src/FerreteriaMVC.Web/Models/Proveedor.cs,/usr/src/src/FerreteriaMVC.Web/Models/Venta.cs,/usr/src/src/FerreteriaMVC.Web/Program.cs,/usr/src/src/FerreteriaMVC.Web/Services/CarritoService.cs,/usr/src/src/FerreteriaMVC.Web/Services/CategoriaService.cs,/usr/src/src/FerreteriaMVC.Web/Services/CompraService.cs,/usr/src/src/FerreteriaMVC.Web/Services/Interfaces/ICarritoService.cs,/usr/src/src/FerreteriaMVC.Web/Services/Interfaces/ICategoriaService.cs,/usr/src/src/FerreteriaMVC.Web/Services/Interfaces/ICompraService.cs,/usr/src/src/FerreteriaMVC.Web/Services/Interfaces/IPedidoService.cs,/usr/src/src/FerreteriaMVC.Web/Services/Interfaces/IProductoService.cs,/usr/src/src/FerreteriaMVC.Web/Services/Interfaces/IProveedorService.cs,/usr/src/src/FerreteriaMVC.Web/Services/Interfaces/IReporteService.cs,/usr/src/src/FerreteriaMVC.Web/Services/Interfaces/IVentaService.cs,/usr/src/src/FerreteriaMVC.Web/Services/PedidoService.cs,/usr/src/src/FerreteriaMVC.Web/Services/ProductoService.cs,/usr/src/src/FerreteriaMVC.Web/Services/ProveedorService.cs,/usr/src/src/FerreteriaMVC.Web/Services/ReporteService.cs,/usr/src/src/FerreteriaMVC.Web/Services/VentaService.cs,/usr/src/src/FerreteriaMVC.Web/Validators/ImageValidator.cs,/usr/src/src/FerreteriaMVC.Web/ViewModels/Admin/DashboardViewModel.cs,/usr/src/src/FerreteriaMVC.Web/ViewModels/Tienda/CarritoViewModel.cs,/usr/src/src/FerreteriaMVC.Web/obj/Debug/net8.0/FerreteriaMVC.Web.GlobalUsings.g.cs,\"/usr/src/src/FerreteriaMVC.Web/obj/Debug/net8.0/.NETCoreApp,Version=v8.0.AssemblyAttributes.cs\",/usr/src/src/FerreteriaMVC.Web/obj/Debug/net8.0/FerreteriaMVC.Web.AssemblyInfo.cs,/usr/src/src/FerreteriaMVC.Web/obj/Debug/net8.0/FerreteriaMVC.Web.MvcApplicationPartsAssemblyInfo.cs,/usr/src/src/FerreteriaMVC.Web/obj/Debug/net8.0/FerreteriaMVC.Web.RazorAssemblyInfo.cs,/usr/src/src/FerreteriaMVC.Web/wwwroot/css/admin.css,/usr/src/src/FerreteriaMVC.Web/wwwroot/css/tienda.css,/usr/src/src/FerreteriaMVC.Web/wwwroot/images/productos/18163fbc-3c3a-426a-9d7e-61a66ce4499c.webp,/usr/src/src/FerreteriaMVC.Web/wwwroot/images/productos/3f01dd44-4a72-4ab4-ace0-f52293dc3e40.webp,/usr/src/src/FerreteriaMVC.Web/wwwroot/images/productos/7eb47bef-eff5-40df-92ad-b93b79707d22.webp,/usr/src/src/FerreteriaMVC.Web/appsettings.Development.json,/usr/src/src/FerreteriaMVC.Web/appsettings.json,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Categorias/Crear.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Categorias/Editar.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Categorias/Index.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Compras/Crear.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Compras/Detalle.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Compras/Index.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Dashboard/Index.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Pedidos/Detalle.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Pedidos/Index.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Productos/Crear.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Productos/Editar.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Productos/Index.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Proveedores/Crear.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Proveedores/Editar.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Proveedores/Index.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Reportes/Index.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Usuarios/Index.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Ventas/Crear.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Ventas/Detalle.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/Ventas/Index.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/_ViewImports.cshtml,/usr/src/src/FerreteriaMVC.Web/Areas/Admin/Views/_ViewStart.cshtml,/usr/src/src/FerreteriaMVC.Web/Views/Account/AccessDenied.cshtml,/usr/src/src/FerreteriaMVC.Web/Views/Account/Login.cshtml,/usr/src/src/FerreteriaMVC.Web/Views/Account/Register.cshtml,/usr/src/src/FerreteriaMVC.Web/Views/Carrito/Index.cshtml,/usr/src/src/FerreteriaMVC.Web/Views/Catalogo/Detalle.cshtml,/usr/src/src/FerreteriaMVC.Web/Views/Catalogo/Index.cshtml,/usr/src/src/FerreteriaMVC.Web/Views/Home/Error.cshtml,/usr/src/src/FerreteriaMVC.Web/Views/Home/Index.cshtml,/usr/src/src/FerreteriaMVC.Web/Views/Pedido/Detalle.cshtml,/usr/src/src/FerreteriaMVC.Web/Views/Pedido/MisPedidos.cshtml,/usr/src/src/FerreteriaMVC.Web/Views/Shared/_Layout.cshtml,/usr/src/src/FerreteriaMVC.Web/Views/_ViewImports.cshtml,/usr/src/src/FerreteriaMVC.Web/Views/_ViewStart.cshtml,/usr/src/src/FerreteriaMVC.Web/logs/ferreteria-20260612.log,/usr/src/src/FerreteriaMVC.Web/Properties/launchSettings.json,/usr/src/src/FerreteriaMVC.Web/obj/FerreteriaMVC.Web.csproj.nuget.dgspec.json,/usr/src/src/FerreteriaMVC.Web/obj/project.assets.json,/usr/src/src/FerreteriaMVC.Web/bin/Debug/net8.0/appsettings.Development.json,/usr/src/src/FerreteriaMVC.Web/bin/Debug/net8.0/appsettings.json,/usr/src/src/FerreteriaMVC.Web/bin/Debug/net8.0/FerreteriaMVC.Web.deps.json,/usr/src/src/FerreteriaMVC.Web/bin/Debug/net8.0/FerreteriaMVC.Web.runtimeconfig.json,/usr/src/src/FerreteriaMVC.Web/bin/Debug/net8.0/FerreteriaMVC.Web.staticwebassets.runtime.json,/usr/src/src/FerreteriaMVC.Web/obj/Debug/net8.0/FerreteriaMVC.Web.sourcelink.json,/usr/src/src/FerreteriaMVC.Web/obj/Debug/net8.0/staticwebassets.build.json,/usr/src/src/FerreteriaMVC.Web/obj/Debug/net8.0/staticwebassets.development.json,/usr/src/src/FerreteriaMVC.Web/obj/Debug/net8.0/staticwebassets.pack.json"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.cs.analyzer.projectOutPaths",
+      "value": "/usr/src/.sonarqube/out/0"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.cs.roslyn.reportFilePaths",
+      "value": "/usr/src/.sonarqube/out/0/Issues.json"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.cs.scanner.telemetry",
+      "value": "/usr/src/.sonarqube/out/0/Telemetry.json"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.projectKey",
+      "value": "FerreteriaMVC:B2C3D4E5-F6A7-8901-BCDE-F12345678901"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.projectName",
+      "value": "FerreteriaMVC.Tests"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.projectBaseDir",
+      "value": "/usr/src/tests/FerreteriaMVC.Tests"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.working.directory",
+      "value": "/usr/src/.sonarqube/out/.sonar/mod1"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.tests",
+      "value": "/usr/src/tests/FerreteriaMVC.Tests/obj/FerreteriaMVC.Tests.csproj.nuget.dgspec.json,/usr/src/tests/FerreteriaMVC.Tests/obj/project.assets.json,/usr/src/tests/FerreteriaMVC.Tests/bin/Debug/net8.0/appsettings.Development.json,/usr/src/tests/FerreteriaMVC.Tests/bin/Debug/net8.0/appsettings.json,/usr/src/tests/FerreteriaMVC.Tests/bin/Debug/net8.0/FerreteriaMVC.Tests.deps.json,/usr/src/tests/FerreteriaMVC.Tests/bin/Debug/net8.0/FerreteriaMVC.Tests.runtimeconfig.json,/usr/src/tests/FerreteriaMVC.Tests/bin/Debug/net8.0/FerreteriaMVC.Web.deps.json,/usr/src/tests/FerreteriaMVC.Tests/bin/Debug/net8.0/FerreteriaMVC.Web.runtimeconfig.json,/usr/src/tests/FerreteriaMVC.Tests/bin/Debug/net8.0/FerreteriaMVC.Web.staticwebassets.runtime.json,/usr/src/tests/FerreteriaMVC.Tests/obj/Debug/net8.0/FerreteriaMVC.Tests.sourcelink.json,/usr/src/tests/FerreteriaMVC.Tests/GlobalUsings.cs,/usr/src/tests/FerreteriaMVC.Tests/Helpers/TestDbHelper.cs,/usr/src/tests/FerreteriaMVC.Tests/Unit/Models/ModelTests.cs,/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/CarritoServiceTests.cs,/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/CategoriaServiceTests.cs,/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/CompraServiceTests.cs,/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/PedidoEstadoTests.cs,/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/PedidoServiceTests.cs,/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/ProductoServiceTests.cs,/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/ProveedorServiceTests.cs,/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/ReporteServiceTests.cs,/usr/src/tests/FerreteriaMVC.Tests/Unit/Services/VentaServiceTests.cs,/usr/src/tests/FerreteriaMVC.Tests/Unit/Validators/ImageValidatorTests.cs"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.cs.analyzer.projectOutPaths",
+      "value": "/usr/src/.sonarqube/out/1"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.cs.roslyn.reportFilePaths",
+      "value": "/usr/src/.sonarqube/out/1/Issues.json"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.cs.scanner.telemetry",
+      "value": "/usr/src/.sonarqube/out/1/Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://devsecops-sonarqube:9000"
+    },
+    {
+      "key": "sonar.scanner.skipJreProvisioning",
+      "value": "true"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}
